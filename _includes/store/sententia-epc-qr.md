@@ -71,7 +71,7 @@ Wer die Position oder Gestaltung selbst bestimmen möchte, nutzt die folgenden V
 | --- | --- |
 | `invoice['epc_qr.image']` | QR-Code als Bild (SVG-Data-URI), für `<img src="...">` |
 | `invoice['epc_qr.recipient']` | Empfänger<br><span class="text-muted fs-sm">Sententia GmbH</span> |
-| `invoice['epc_qr.iban']` | IBAN in Viererblöcken<br><span class="text-muted fs-sm">AT71 4501 0001 0926 0612</span> |
+| `invoice['epc_qr.iban']` | IBAN in Viererblöcken<br><span class="text-muted fs-sm">AT49 2011 1858 8650 5000</span> |
 | `invoice['epc_qr.bic']` | BIC, leer wenn in der Vorlage keiner hinterlegt ist |
 | `invoice['epc_qr.amount']` | Betrag, formatiert wie die Rechnungssumme<br><span class="text-muted fs-sm">216,00 €</span> |
 | `invoice['epc_qr.reference']` | Verwendungszweck (die Rechnungsnummer)<br><span class="text-muted fs-sm">K2026/00011</span> |
@@ -193,7 +193,7 @@ To place or design it yourself, use the variables below in your Twig invoice tem
 | --- | --- |
 | `invoice['epc_qr.image']` | QR code as image (SVG data URI), for `<img src="...">` |
 | `invoice['epc_qr.recipient']` | Beneficiary<br><span class="text-muted fs-sm">Sententia GmbH</span> |
-| `invoice['epc_qr.iban']` | IBAN in blocks of four<br><span class="text-muted fs-sm">AT71 4501 0001 0926 0612</span> |
+| `invoice['epc_qr.iban']` | IBAN in blocks of four<br><span class="text-muted fs-sm">AT49 2011 1858 8650 5000</span> |
 | `invoice['epc_qr.bic']` | BIC, empty if none is set on the template |
 | `invoice['epc_qr.amount']` | Amount, formatted like the invoice total<br><span class="text-muted fs-sm">216,00 €</span> |
 | `invoice['epc_qr.reference']` | Remittance text (the invoice number)<br><span class="text-muted fs-sm">K2026/00011</span> |
